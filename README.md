@@ -1,4 +1,4 @@
-# CESI: benchmark de inferencia local con Ollama
+# Configuración y Evaluación de Sistemas Informáticos: benchmark de inferencia local con Ollama
 
 Proyecto experimental para medir cómo afectan el modelo, la cuantización y el hardware al rendimiento de la inferencia local de LLM. El benchmark registra velocidad de generación, TTFT (tiempo hasta el primer token), memoria RAM/VRAM y uso de CPU/GPU. El análisis calcula estadísticas y contrastes, y genera tablas y gráficas.
 
@@ -6,10 +6,10 @@ La inferencia se ejecuta localmente mediante la API de Ollama. La primera descar
 
 ## Autores
 
-- Javier Rey Vigara (`i42revij`)
-- Paula López Villalba (`i32lovip`)
-- Pedro Molina Borrego (`i42mobop`)
-- Esther Salinas Sánchez (`i42sasae`)
+- Javier Rey Vigara (https://github.com/javii-rv)
+- Paula López Villalba (https://github.com/Paulalopezvillalba)
+- Pedro Molina Borrego (https://github.com/pedroMolinaBorrego)
+- Esther Salinas Sánchez (https://github.com/EstherSalinas24)
 
 ## Qué compara
 
